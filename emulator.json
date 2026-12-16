@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "ps2emu",
+  "system": "ps2",
+  "system_name": "PlayStation 2",
+  "about": "A PlayStation 2 emulator in Rust.",
+  "source": "emuforge/ps2emu",
+  "docs": "/ps2emu/",
+  "media": "/ps2emu-compatibility/"
+}
